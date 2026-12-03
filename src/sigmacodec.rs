@@ -1,6 +1,6 @@
 //! SigmaCodec - Multimedia Codec Manager
 //!
-//! Inspired by GStreamer and FFmpeg, this module provides comprehensive multimedia
+//! SigmaOS-native component
 //! codec management including codec registration, format conversion, and media processing.
 
 
