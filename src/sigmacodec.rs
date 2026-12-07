@@ -3,7 +3,6 @@
 //! SigmaOS-native component
 //! codec management including codec registration, format conversion, and media processing.
 
-
 extern crate alloc;
 use alloc::collections::BTreeMap;
 use alloc::string::String;
@@ -12,51 +11,82 @@ use core::sync::atomic::{AtomicBool, Ordering};
 /// Codec type enumeration
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum CodecType {
+    /// Audio codec (AAC, MP3, Opus, FLAC, Vorbis, PCM).
     Audio,
+    /// Video codec (H.264, H.265, VP8, VP9, AV1).
     Video,
+    /// Subtitle/text codec (SubRip, WebVTT).
     Subtitle,
+    /// Unrecognized codec type.
     Unknown,
 }
 
 /// Codec format enumeration
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum CodecFormat {
+    /// H.264 / AVC video.
     H264,
+    /// H.265 / HEVC video.
     H265,
+    /// VP8 video.
     VP8,
+    /// VP9 video.
     VP9,
+    /// AV1 video.
     AV1,
+    /// AAC audio.
     AAC,
+    /// MP3 audio.
     MP3,
+    /// Opus audio.
     Opus,
+    /// FLAC lossless audio.
     FLAC,
+    /// Vorbis audio.
     Vorbis,
+    /// Uncompressed PCM audio.
     PCM,
+    /// SubRip (.srt) subtitles.
     SubRip,
+    /// WebVTT subtitles.
     WebVTT,
+    /// Unrecognized codec format.
     Unknown,
 }
 
 /// Codec state enumeration
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum CodecState {
+    /// Codec registered but not processing.
     Idle,
+    /// Currently decoding a stream.
     Decoding,
+    /// Currently encoding a stream.
     Encoding,
+    /// Last operation failed.
     Error,
+    /// State could not be determined.
     Unknown,
 }
 
 /// Codec data structure
 #[derive(Debug, Clone)]
 pub struct Codec {
+    /// Unique identifier for this codec registration.
     pub codec_id: String,
+    /// Human-readable codec name.
     pub codec_name: String,
+    /// Broad codec category.
     pub codec_type: CodecType,
+    /// Specific codec format.
     pub codec_format: CodecFormat,
+    /// Current processing state.
     pub state: CodecState,
+    /// Whether the codec is enabled for use.
     pub enabled: bool,
+    /// Selection priority (higher wins).
     pub priority: u32,
+    /// Free-form description of the codec.
     pub description: String,
 }
 
