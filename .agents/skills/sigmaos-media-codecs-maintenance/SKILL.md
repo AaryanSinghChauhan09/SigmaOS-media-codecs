@@ -1,6 +1,6 @@
 ---
 name: sigmaos-media-codecs-maintenance
-description: Maintain SigmaOS-media-codecs (system): Media codec support: GStreamer plugins, FFmpeg, hardware decode, codec licensing
+description: "Maintain SigmaOS-media-codecs (system): Media codec support: GStreamer plugins, FFmpeg, hardware decode, codec licensing"
 ---
 
 # SigmaOS-media-codecs Maintenance & Parity Skill
