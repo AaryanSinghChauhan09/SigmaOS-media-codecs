@@ -4,7 +4,7 @@ Media codec support: GStreamer plugins, FFmpeg, hardware decode, codec licensing
 
 ## Overview
 
-`SigmaOS-media-codecs` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-media-codecs` — Media codec support: GStreamer plugins, FFmpeg, hardware decode, codec licensing. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
