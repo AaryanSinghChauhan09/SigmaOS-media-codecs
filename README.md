@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-video-codec-libraries`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-video-codec-libraries. Repo archived (reversible via unarchive).
+
 ## Next milestone
 
 Hardware and runtime integration
