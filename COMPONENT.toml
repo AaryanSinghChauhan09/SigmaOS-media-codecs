@@ -7,7 +7,7 @@ description = "Media codec support: GStreamer plugins, FFmpeg, hardware decode, 
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-media-codecs"]
 depends_on = []
 
 [maturity]
