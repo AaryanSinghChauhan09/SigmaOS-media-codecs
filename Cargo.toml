@@ -3,7 +3,7 @@ name = "SigmaOS-media-codecs"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS media_codecs component"
+description = "Media codec support: GStreamer plugins, FFmpeg, hardware decode, codec licensing"
 
 [lib]
 name = "media_codecs"
