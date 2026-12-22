@@ -4,7 +4,7 @@ Media codec support: GStreamer plugins, FFmpeg, hardware decode, codec licensing
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-media-codecs`
 - **Maturity:** Implemented
 - **Language:** rust
 
