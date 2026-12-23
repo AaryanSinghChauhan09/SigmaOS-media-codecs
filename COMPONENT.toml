@@ -4,6 +4,7 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 description = "Media codec support: GStreamer plugins, FFmpeg, hardware decode, codec licensing"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
